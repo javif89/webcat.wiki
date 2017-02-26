@@ -1,0 +1,2 @@
+# The Parser.py library
+The `parse(file)` method in the parser library read the passed file line by line and when it reaches a `<lolxd>` tag it gets the text in between and runs it through lci using the [subprocess](https://docs.python.org/3/library/subprocess.html) module.
